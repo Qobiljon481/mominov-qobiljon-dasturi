@@ -1,0 +1,1 @@
+# mominov-qobiljon-dasturi
